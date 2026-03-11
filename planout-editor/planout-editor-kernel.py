@@ -1,6 +1,6 @@
 from flask import Flask, jsonify, render_template, request, url_for
 app = Flask(__name__)
-from planout.interpreter import Interpreter
+from python.planout.interpreter import Interpreter
 import traceback
 import json
 import sys
